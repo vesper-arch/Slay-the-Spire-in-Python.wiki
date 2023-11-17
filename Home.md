@@ -4,9 +4,9 @@ This is just a less ad-heavy version of the Slay the Spire fandom page for more 
 
 ### Characters
 > Ironclad
-> Silent
-> Defect
-> Watcher
+Silent
+Defect
+Watcher
 
 ### Potions
 
